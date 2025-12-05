@@ -1,0 +1,26 @@
+# ... existing code ...
+# 更新后的依赖版本
+numpy==1.19.3
+Cython==0.29.36
+
+pillow==9.5.0
+scipy==1.9.3
+scikit-learn==1.0.2
+filterpy==1.4.5
+numba==0.43.1
+matplotlib==3.6.2
+opencv-python-headless==3.4.10.37
+
+setuptools==59.8.0
+glob2==0.6
+PyYAML==5.4
+easydict==1.9
+llvmlite==0.39.1
+scikit-image==0.19.3
+scikit-video==1.1.11
+terminaltables
+wheel==0.45.1
+#nuscenes-devkit==1.1.9
+#motmetrics<=1.1.3
+#pandas>=0.24
+# ... existing code ...
